@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صدقة جارية عن روح محمد وفاطمة</title>
+
+<style>
+body {
+    font-family: Tahoma, Arial;
+    background: #f4f7f8;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+.dua-main {
+    font-size: 20px;
+    margin: 15px 0 25px 0;
+    color: #555;
+}
+
+.section {
+    margin-top: 25px;
+    padding: 15px;
+    background: #eef2f3;
+    border-radius: 10px;
+}
+
+.thikr {
+    margin: 15px 0;
+}
+
+.count {
+    font-size: 28px;
+    margin: 10px;
+    color: #27ae60;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #27ae60;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #219150;
+}
+
+.link-btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.link-btn:hover {
+    background: #2980b9;
+}
+
+.dua-box {
+    background: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>صدقة جارية عن روح</h1>
+<h1>محمد وفاطمة</h1>
+
+<div class="dua-main">
+اللهم ارحمهم ويغفرلهم واجعل هذا الموقع صدقة جارية عن روحهم 🤍
+</div>
+
+<div class="section">
+<h2>📖 قراءة سورة يس</h2>
+<a class="link-btn" href="https://quran.com/36" target="_blank">
+اضغط هنا لقراءة سورة يس
+</a>
+</div>
+
+<div class="section">
+<h2>🤲 أدعية للميت</h2>
+
+<div class="dua-box">
+اللهم اغفر لهم وارحمهم وعافهم واعف عنهم
+</div>
+
+<div class="dua-box">
+اللهم اجعل قبرهم روضة من رياض الجنة
+</div>
+
+<div class="dua-box">
+اللهم ارفع درجتهم في المهديين واخلفهم في عقبهم في الغابرين
+</div>
+
+<div class="dua-box">
+اللهم اجعل أعمالهم صدقة جارية ونوراً لهم
+</div>
+
+</div>
+
+<div class="section">
+<h2>📿 التسبيح</h2>
+
+<div class="thikr">
+سبحان الله
+<div class="count" id="c1">0</div>
+<button onclick="inc('c1')">تسبيح</button>
+</div>
+
+<div class="thikr">
+الحمد لله
+<div class="count" id="c2">0</div>
+<button onclick="inc('c2')">تسبيح</button>
+</div>
+
+<div class="thikr">
+الله أكبر
+<div class="count" id="c3">0</div>
+<button onclick="inc('c3')">تسبيح</button>
+</div>
+
+<div class="thikr">
+لا إله إلا الله
+<div class="count" id="c4">0</div>
+<button onclick="inc('c4')">تسبيح</button>
+</div>
+
+</div>
+
+<div class="footer">
+صدقة جارية 🤍
+</div>
+
+</div>
+
+<script>
+function inc(id){
+    let el = document.getElementById(id);
+    let num = localStorage.getItem(id) || 0;
+    num++;
+    localStorage.setItem(id, num);
+    el.innerText = num;
+}
+
+window.onload = function(){
+    ["c1","c2","c3","c4"].forEach(function(id){
+        let num = localStorage.getItem(id) || 0;
+        document.getElementById(id).innerText = num;
+    });
+}
+</script>
+
+</body>
+</html>
